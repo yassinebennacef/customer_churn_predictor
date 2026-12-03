@@ -1,0 +1,21 @@
+# Secrets and local settings
+backend/.env
+.env
+.claude/
+
+# Environments and dependencies
+venv/
+.venv/
+node_modules/
+__pycache__/
+*.pyc
+
+# Build and generated files
+frontend/dist/
+backend/customers_export.csv
+frontend/vite.launch.config.js
+.ipynb_checkpoints/
+
+# Data: download from Kaggle (see backend/data/README.md)
+backend/data/raw/*.csv
+backend/data/processed/*.csv
